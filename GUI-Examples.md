@@ -14,11 +14,11 @@ Running clip of case 11:
 
 Example from case 0:
 
-![]()
+![](https://i.imgur.com/tVY8F3s.png)
 
 Example from case 5:
 
-![]()
+![](https://i.imgur.com/emuo2lT.png)
 
 Example from case 11:
 
