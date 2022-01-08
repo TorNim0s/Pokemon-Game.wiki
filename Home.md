@@ -15,14 +15,14 @@ With a mission to "catch" as many pokemons as we can within a given time limit f
 
 #
 
-[The Algorithm]()
+[The Algorithm](https://github.com/TorNim0s/Pokemon-Game/wiki/The-Algorithm)
 
-[Code Description]()
+[Code Description](https://github.com/TorNim0s/Pokemon-Game/wiki/Code-Description)
 
-[GUI Examples]() - more than the README + running clip
+[GUI Examples](https://github.com/TorNim0s/Pokemon-Game/wiki/GUI-Examples) - more than the README + running clip
 
-[How to Run]()
+[How to Run](https://github.com/TorNim0s/Pokemon-Game/wiki/How-to-Run)
 
-[Results]()
+[Results](https://github.com/TorNim0s/Pokemon-Game/wiki/Results)
 
-[UML]()
+[UML](https://github.com/TorNim0s/Pokemon-Game/wiki/UML)
