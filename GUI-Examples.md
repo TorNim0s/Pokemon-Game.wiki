@@ -10,7 +10,7 @@
 
 Running clip of case 11:
 
-![]()
+![](https://i.imgur.com/rEAFiWZ.mp4)
 
 Example from case 0:
 
