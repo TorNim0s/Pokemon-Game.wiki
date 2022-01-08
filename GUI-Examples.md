@@ -8,9 +8,11 @@
    - Our grade for the game which is based on the number of pokemons we caught.
    - A stop button, to stop the game gracefully.
 
+[Full run case 11](https://www.youtube.com/watch?v=FQn5bDPchAg)
+
 Running clip of case 11:
 
-![](https://i.imgur.com/rEAFiWZ.mp4)
+![](https://i.imgur.com/5ikI0pm.gif)
 
 Example from case 0:
 
